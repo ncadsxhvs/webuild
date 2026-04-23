@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "suppliers": "供应商",
+    "agents": "中介",
+    "handymen": "工匠",
+    "logistics": "物流",
+    "storage": "仓储",
+    "signIn": "登录"
+  },
+  "footer": {
+    "tagline": "一个平台，服务全球房地产的建设者、销售者、运输者与维护者。",
+    "columns": {
+      "platform": "平台",
+      "resources": "资源",
+      "company": "公司"
+    },
+    "resources": {
+      "howItWorks": "使用说明",
+      "verification": "资质认证",
+      "escrow": "托管与支付",
+      "api": "开发者 API"
+    },
+    "company": {
+      "about": "关于我们",
+      "press": "媒体报道",
+      "contact": "联系我们",
+      "legal": "法律条款"
+    },
+    "copyright": "© {year} BuildConnect · 旧金山",
+    "builtFor": "为开发商、中介与业主打造"
+  },
+  "notFound": {
+    "code": "404 · 未找到",
+    "title": "此地址",
+    "titleItalic": "无内容。",
+    "body": "您访问的页面已移动、更名或从未存在。请从首页重新开始。",
+    "cta": "返回 BuildConnect →"
+  },
+  "meta": {
+    "root": {
+      "titleDefault": "BuildConnect — 房地产开发一站式市场",
+      "titleTemplate": "%s — BuildConnect",
+      "description": "采购建材、预约认证工匠，加速项目推进。BuildConnect 是开发商、中介与业主的统一平台。",
+      "ogTitle": "BuildConnect",
+      "ogDescription": "建设、采购、连接。房地产开发一站式市场。"
+    },
+    "handyman": {
+      "title": "工匠服务",
+      "description": "保险认证的技工，内置日程管理。"
+    }
+  },
+  "languageSwitcher": {
+    "label": "语言",
+    "en": "EN",
+    "zh-CN": "中文"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "suppliers": "Suppliers",
+    "agents": "Agents",
+    "handymen": "Handymen",
+    "logistics": "Logistics",
+    "storage": "Storage",
+    "signIn": "Sign in"
+  },
+  "footer": {
+    "tagline": "One portal for the people who build, sell, move, and maintain the world's real estate.",
+    "columns": {
+      "platform": "Platform",
+      "resources": "Resources",
+      "company": "Company"
+    },
+    "resources": {
+      "howItWorks": "How it works",
+      "verification": "Verification",
+      "escrow": "Escrow & payments",
+      "api": "Developer API"
+    },
+    "company": {
+      "about": "About",
+      "press": "Press",
+      "contact": "Contact",
+      "legal": "Legal"
+    },
+    "copyright": "© {year} BuildConnect · San Francisco",
+    "builtFor": "Built for developers, agents & owners"
+  },
+  "notFound": {
+    "code": "404 · Not found",
+    "title": "Nothing",
+    "titleItalic": "at this address.",
+    "body": "The page you're looking for has moved, been renamed, or never existed. Start from the index.",
+    "cta": "Back to BuildConnect →"
+  },
+  "meta": {
+    "root": {
+      "titleDefault": "BuildConnect — The marketplace for real estate development",
+      "titleTemplate": "%s — BuildConnect",
+      "description": "Source materials, book vetted trades, and move projects forward. BuildConnect is the single portal for developers, agents, and owners.",
+      "ogTitle": "BuildConnect",
+      "ogDescription": "Build. Source. Connect. The marketplace for real estate development."
+    },
+    "handyman": {
+      "title": "Handyman Services",
+      "description": "Insurance-verified trades on an integrated calendar."
+    }
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "EN",
+    "zh-CN": "中文"
+  }
+}

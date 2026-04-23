@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '\\n---\\n## session-end %s\\ncwd: %s\\n' \"$(date '+%Y-%m-%d %H:%M:%S %Z')\" \"$PWD\" >> /Users/ddctu/git/brain_base/Projects/webuild/log.md"
+          },
+          {
+            "type": "command",
+            "command": "printf '\\n---\\n## session-end %s\\ncwd: %s\\n' \"$(date '+%Y-%m-%d %H:%M:%S %Z')\" \"$PWD\" >> /Users/ddctu/git/webuild/log.md"
+          }
+        ]
+      }
+    ]
+  }
+}
